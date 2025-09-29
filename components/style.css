@@ -1,0 +1,72 @@
+#logo { 
+    height: 60px; width: auto; 
+}
+
+.group-photo{
+    width: 500px;
+    height: auto;
+    margin-bottom: 5px;
+}
+
+.nav-link{
+    font-weight: bold;
+    color: #181D54;
+}
+
+.nav-link:hover{
+    color: #4e57bc;
+}
+
+.lang-btn{
+    color: #181D54;
+    font-weight: bold;
+    outline-color: #181D54;
+}
+
+.lang-btn:hover{
+    background-color: #3e4ad0;
+}
+
+.lang-btn.active{
+    background-color: #181D54;
+}
+
+.navbar-collapse:not(.show) .dropdown:hover .dropdown-menu {
+  display: block;
+  margin-top: 0;
+}
+
+h1{
+    color: white;
+    font-weight: bold;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+h6, h5, h4, div, span, .card-title{
+    color: #181D54;
+}
+
+.title{
+    background-color: #181D54;
+    padding-top: 30px;
+    padding-bottom: 30px;
+}
+
+#about{
+    margin-right: 10%;
+}
+
+.btn-send-msg, .btn-prim{
+    background-color:#181D54;
+    color: white;
+}
+
+.btn-send-msg:hover, .btn-prim:hover{
+    background-color: #3e4ad0;  
+    color: white;
+}
+
+.border-blue{
+    border: solid #181D54 2px;
+}
